@@ -1,0 +1,3 @@
+from models.autor import Autor
+from models.livro import Livro
+
